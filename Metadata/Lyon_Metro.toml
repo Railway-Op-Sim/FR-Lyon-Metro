@@ -1,0 +1,12 @@
+schema_version = "2"
+img_files = [ "Lyon_Metro.bmp",]
+release_date = "2026-12-27"
+version = "1.0.0"
+country_code = "FR"
+factual = true
+description = ""
+display_name = "Lyon Metro"
+name = "Lyon Metro"
+signal_position = "left"
+author = "Kristian Zarębski"
+contributors = []
