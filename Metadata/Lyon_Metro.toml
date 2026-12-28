@@ -1,6 +1,8 @@
 schema_version = "2"
 img_files = [ "Lyon_Metro.bmp",]
 rly_file = "Lyon_Metro.rly"
+ttb_files = ["Lyon_Metro_SuThu_2027.ttb",]
+ssn_files = ["Lyon_Metro_SuThu_2027.ssn",]
 release_date = "2026-12-27"
 version = "1.0.0"
 country_code = "FR"
