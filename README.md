@@ -13,7 +13,7 @@ Simulation of the Lyon Metro network which serves the city of Lyon in France. Th
 | Naming | :heavy_check_mark:      |
 | Speed Limits | :heavy_check_mark: |
 | Distances | :heavy_check_mark: |
-| Timetable | :x: |
+| Timetable | :heavy_check_mark: |
 | Documentation | :x: |
 
 
