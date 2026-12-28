@@ -1,5 +1,5 @@
 schema_version = "2"
-img_files = ["Lyon_Metro.bmp"]
+img_files = [ "Lyon_Metro.bmp",]
 rly_file = "Lyon_Metro.rly"
 release_date = "2026-12-27"
 version = "1.0.0"
