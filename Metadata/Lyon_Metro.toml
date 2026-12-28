@@ -1,10 +1,11 @@
 schema_version = "2"
-img_files = [ "Lyon_Metro.bmp",]
+img_files = ["Lyon_Metro.bmp"]
 rly_file = "Lyon_Metro.rly"
 release_date = "2026-12-27"
 version = "1.0.0"
 country_code = "FR"
 factual = true
+year = 2027
 description = "Representation of the Lyon Metro network in 2026/2027."
 display_name = "Lyon Metro"
 name = "Lyon Metro"
