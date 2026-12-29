@@ -2,6 +2,8 @@
 
 This simulation is a representation of the Lyon Metro network in 2027. The system consists of four railways labelled Lines A-D which connect the suburbs of to the city centre. An unusual feature of the Lyon metro is that unlike other subway systems within France trains run on the left hand side.
 
+Simulation developed by Krizar, special thanks to Mohan for improving the timetable.
+
 ## Overview of Lines
 
 ### Line A
