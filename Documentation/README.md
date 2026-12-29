@@ -61,4 +61,4 @@ As there is no official schedule for services the time intervals have been appro
 
 ## Development
 
-Contributions are welcome for this project, however I ask that they be reviewed and tested in full by a _human_ user. Such contributions can be made via GitHub where the project is hosted, the repository can be found [here](https://github.com/Railway-Op-Sim). I ask that any copy of this project acknowledge the contributions of the original author.
+Contributions are welcome for this project, however I ask that they be reviewed and tested in full by a _human_ user. Such contributions can be made via GitHub where the project is hosted, the repository can be found [here](https://github.com/Railway-Op-Sim/FR-Lyon-Metro). I ask that any copy of this project acknowledge the contributions of the original author.
